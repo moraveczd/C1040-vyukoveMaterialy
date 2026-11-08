@@ -269,12 +269,139 @@
     <POTOMCI>
       <name>10</name>
       <DATUM_K_NAZVU></DATUM_K_NAZVU>
-      <ID>9656012</ID>
+      <ID>9981108</ID>
       <NADPIS_PRVKU></NADPIS_PRVKU>
-      <OBSAH>Týden 10</OBSAH>
+      <OBSAH>Týden 10 – Test 3</OBSAH>
       <OBSAH_CLOB></OBSAH_CLOB>
       <PORADI>10</PORADI>
-      <POTOMCI></POTOMCI>
+      <POTOMCI>
+        <name>1</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9981109</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>Materiály ke studiu</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>1</PORADI>
+        <POTOMCI></POTOMCI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10065405</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720169</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO>31. 12. 2999 00:00</STUDOVAT_DO>
+        <STUDOVAT_OD>1. 1. 2000 00:00</STUDOVAT_OD>
+        <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
+        <ZMENENO>8. 11. 2026 20:22</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE>a</ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>2</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9981110</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>Řešení minulého domácího úkolu</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>2</PORADI>
+        <POTOMCI>
+          <name>1</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9981114</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>1</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10065410</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10065406</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 20:22</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>2</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9981115</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>/el/sci/podzim2026/C1040/203610766/C1040-HW08-reseni.pdf</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>2</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10065411</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10065406</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE>embed</SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>o</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 20:22</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10065406</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720169</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO>31. 12. 2999 00:00</STUDOVAT_DO>
+        <STUDOVAT_OD>1. 1. 2000 00:00</STUDOVAT_OD>
+        <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
+        <ZMENENO>8. 11. 2026 20:22</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE>a</ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>3</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9981111</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>Domácí úkol</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>3</PORADI>
+        <POTOMCI></POTOMCI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10065407</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720169</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO>31. 12. 2999 00:00</STUDOVAT_DO>
+        <STUDOVAT_OD>1. 1. 2000 00:00</STUDOVAT_OD>
+        <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
+        <ZMENENO>8. 11. 2026 20:22</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE>a</ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>4</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9981112</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>4</PORADI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10065408</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720169</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO></STUDOVAT_DO>
+        <STUDOVAT_OD></STUDOVAT_OD>
+        <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+        <ZMENENO>8. 11. 2026 20:22</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE></ZVEREJNENE>
+      </POTOMCI>
       <POTOMCI_RODIC></POTOMCI_RODIC>
       <PRECTENOST></PRECTENOST>
       <PRIORITA_CTENI></PRIORITA_CTENI>
@@ -284,7 +411,7 @@
       <STUDOVAT_DO>25. 11. 2026 00:00</STUDOVAT_DO>
       <STUDOVAT_OD>19. 11. 2026 00:00</STUDOVAT_OD>
       <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
-      <ZMENENO>16. 9. 2026 20:18</ZMENENO>
+      <ZMENENO>8. 11. 2026 20:22</ZMENENO>
       <ZMENIL>42228</ZMENIL>
       <ZVEREJNENE>d</ZVEREJNENE>
     </POTOMCI>
@@ -2472,22 +2599,43 @@
         <POTOMCI>
           <name>7</name>
           <DATUM_K_NAZVU></DATUM_K_NAZVU>
-          <ID>9912244</ID>
+          <ID>9977449</ID>
           <NADPIS_PRVKU></NADPIS_PRVKU>
-          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;
-		&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH>/el/sci/podzim2026/C1040/203610766/Dipolmoment.png</OBSAH>
           <OBSAH_CLOB></OBSAH_CLOB>
           <PORADI>7</PORADI>
           <POTOMCI_RODIC></POTOMCI_RODIC>
           <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI>k</PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10061559</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989055</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>o</TYP_PRVKU_ID>
+          <ZMENENO>7. 11. 2026 11:24</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>8</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9977448</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+		&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>8</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
           <PRIORITA_CTENI></PRIORITA_CTENI>
-          <PRVEK_EKVIVALENCE_ID>9989074</PRVEK_EKVIVALENCE_ID>
+          <PRVEK_EKVIVALENCE_ID>10061558</PRVEK_EKVIVALENCE_ID>
           <RODIC_EKVIVALENCE_ID>9989055</RODIC_EKVIVALENCE_ID>
           <SPECIFIKACE></SPECIFIKACE>
           <STUDOVAT_DO></STUDOVAT_DO>
           <STUDOVAT_OD></STUDOVAT_OD>
           <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
-          <ZMENENO>25. 10. 2026 14:53</ZMENENO>
+          <ZMENENO>7. 11. 2026 11:23</ZMENENO>
           <ZMENIL>42228</ZMENIL>
           <ZVEREJNENE></ZVEREJNENE>
         </POTOMCI>
@@ -2694,29 +2842,51 @@
     <POTOMCI>
       <name>8</name>
       <DATUM_K_NAZVU></DATUM_K_NAZVU>
-      <ID>9656010</ID>
+      <ID>9961058</ID>
       <NADPIS_PRVKU></NADPIS_PRVKU>
-      <OBSAH>Týden 8</OBSAH>
-      <OBSAH_CLOB></OBSAH_CLOB>
+      <OBSAH>Týden 8 – diagramy MO, koncentrace, komplexní sloučeniny</OBSAH>
+      <OBSAH_CLOB>V tomto týdnu dokončíme diagramy molekulových orbitalů dvouatomových sloučenin, projdeme koncentrace a pokud zbyde čas, tak začneme téma koordinační sloučeniny</OBSAH_CLOB>
       <PORADI>8</PORADI>
+      <POTOMCI>
+        <name>-1</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9961062</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>V tomto týdnu dokončíme diagramy molekulových orbitalů dvouatomových sloučenin, projdeme koncentrace a pokud zbyde čas, tak začneme téma koordinační sloučeniny</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>-1</PORADI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10035360</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720142</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE>anotace</SPECIFIKACE>
+        <STUDOVAT_DO></STUDOVAT_DO>
+        <STUDOVAT_OD></STUDOVAT_OD>
+        <TYP_PRVKU_ID>t</TYP_PRVKU_ID>
+        <ZMENENO>4. 11. 2026 06:41</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE></ZVEREJNENE>
+      </POTOMCI>
       <POTOMCI>
         <name>1</name>
         <DATUM_K_NAZVU></DATUM_K_NAZVU>
-        <ID>9912260</ID>
+        <ID>9961059</ID>
         <NADPIS_PRVKU></NADPIS_PRVKU>
-        <OBSAH>&lt;p&gt;&lt;br&gt;</OBSAH>
+        <OBSAH>&lt;p&gt;&lt;br&gt;
+		&lt;/p&gt;</OBSAH>
         <OBSAH_CLOB></OBSAH_CLOB>
         <PORADI>1</PORADI>
         <POTOMCI_RODIC></POTOMCI_RODIC>
         <PRECTENOST></PRECTENOST>
         <PRIORITA_CTENI></PRIORITA_CTENI>
-        <PRVEK_EKVIVALENCE_ID>9989089</PRVEK_EKVIVALENCE_ID>
+        <PRVEK_EKVIVALENCE_ID>10035357</PRVEK_EKVIVALENCE_ID>
         <RODIC_EKVIVALENCE_ID>9720142</RODIC_EKVIVALENCE_ID>
         <SPECIFIKACE></SPECIFIKACE>
         <STUDOVAT_DO></STUDOVAT_DO>
         <STUDOVAT_OD></STUDOVAT_OD>
         <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
-        <ZMENENO>25. 10. 2026 15:00</ZMENENO>
+        <ZMENENO>4. 11. 2026 06:41</ZMENENO>
         <ZMENIL>42228</ZMENIL>
         <ZVEREJNENE></ZVEREJNENE>
       </POTOMCI>
@@ -2728,7 +2898,174 @@
         <OBSAH>Materiály ke studiu</OBSAH>
         <OBSAH_CLOB></OBSAH_CLOB>
         <PORADI>2</PORADI>
-        <POTOMCI></POTOMCI>
+        <POTOMCI>
+          <name>1</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961063</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>1</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035361</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989090</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 06:43</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>2</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961064</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>https://is.muni.cz/www/moravec/c1040/orbitaly.html|Atomové a molekulové orbitaly</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>2</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035362</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989090</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>w</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 06:43</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>3</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961065</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>https://is.muni.cz/do/rect/el/estud/pedf/js18/obecna_chemie/web/pages/10-teorie-molekulovych-orbitalu.html|Teorie molekulových orbitalů</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>3</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035363</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989090</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>w</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 06:43</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>4</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961066</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch8/mo.html|Molecular Orbital Theory</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>4</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035364</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989090</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>w</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 06:43</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>5</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961067</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>https://z-moravec.net/chemie/zaklady-chemie/koncentrace-roztoku/|Koncentrace roztoků</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>5</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035365</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989090</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>w</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 06:43</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>6</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961068</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>https://z-moravec.net/chemie/zaklady-chemie/koncentrace-roztoku/koncentrace-resene-priklady/|Koncentrace – řešené příklady</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>6</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035366</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989090</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>w</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 06:43</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>7</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961070</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>/www/moravec/c1040/06-koncentrace.pdf</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>7</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035368</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989090</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE>embed</SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>o</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 06:43</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>8</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961069</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>8</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035367</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989090</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 06:43</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
         <POTOMCI_RODIC></POTOMCI_RODIC>
         <PRECTENOST></PRECTENOST>
         <PRIORITA_CTENI></PRIORITA_CTENI>
@@ -2745,21 +3082,21 @@
       <POTOMCI>
         <name>3</name>
         <DATUM_K_NAZVU></DATUM_K_NAZVU>
-        <ID>9912262</ID>
+        <ID>9961060</ID>
         <NADPIS_PRVKU></NADPIS_PRVKU>
-        <OBSAH>&lt;/p&gt;</OBSAH>
+        <OBSAH>&lt;p&gt;&lt;/p&gt;</OBSAH>
         <OBSAH_CLOB></OBSAH_CLOB>
         <PORADI>3</PORADI>
         <POTOMCI_RODIC></POTOMCI_RODIC>
         <PRECTENOST></PRECTENOST>
         <PRIORITA_CTENI></PRIORITA_CTENI>
-        <PRVEK_EKVIVALENCE_ID>9989091</PRVEK_EKVIVALENCE_ID>
+        <PRVEK_EKVIVALENCE_ID>10035358</PRVEK_EKVIVALENCE_ID>
         <RODIC_EKVIVALENCE_ID>9720142</RODIC_EKVIVALENCE_ID>
         <SPECIFIKACE></SPECIFIKACE>
         <STUDOVAT_DO></STUDOVAT_DO>
         <STUDOVAT_OD></STUDOVAT_OD>
         <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
-        <ZMENENO>25. 10. 2026 15:00</ZMENENO>
+        <ZMENENO>4. 11. 2026 06:41</ZMENENO>
         <ZMENIL>42228</ZMENIL>
         <ZVEREJNENE></ZVEREJNENE>
       </POTOMCI>
@@ -2834,7 +3171,48 @@
         <OBSAH>Domácí úkol</OBSAH>
         <OBSAH_CLOB></OBSAH_CLOB>
         <PORADI>5</PORADI>
-        <POTOMCI></POTOMCI>
+        <POTOMCI>
+          <name>1</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961692</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>1</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035888</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989093</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 10:12</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>2</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961702</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>/el/sci/podzim2026/C1040/203610766/C1040-HW07_wuffkofu.pdf</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>2</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035897</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>9989093</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE>embed</SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>o</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 10:18</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
         <POTOMCI_RODIC></POTOMCI_RODIC>
         <PRECTENOST></PRECTENOST>
         <PRIORITA_CTENI></PRIORITA_CTENI>
@@ -2851,21 +3229,21 @@
       <POTOMCI>
         <name>6</name>
         <DATUM_K_NAZVU></DATUM_K_NAZVU>
-        <ID>9912265</ID>
+        <ID>9961061</ID>
         <NADPIS_PRVKU></NADPIS_PRVKU>
-        <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+        <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
         <OBSAH_CLOB></OBSAH_CLOB>
         <PORADI>6</PORADI>
         <POTOMCI_RODIC></POTOMCI_RODIC>
         <PRECTENOST></PRECTENOST>
         <PRIORITA_CTENI></PRIORITA_CTENI>
-        <PRVEK_EKVIVALENCE_ID>9989094</PRVEK_EKVIVALENCE_ID>
+        <PRVEK_EKVIVALENCE_ID>10035359</PRVEK_EKVIVALENCE_ID>
         <RODIC_EKVIVALENCE_ID>9720142</RODIC_EKVIVALENCE_ID>
         <SPECIFIKACE></SPECIFIKACE>
         <STUDOVAT_DO></STUDOVAT_DO>
         <STUDOVAT_OD></STUDOVAT_OD>
         <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
-        <ZMENENO>25. 10. 2026 15:00</ZMENENO>
+        <ZMENENO>4. 11. 2026 06:41</ZMENENO>
         <ZMENIL>42228</ZMENIL>
         <ZVEREJNENE></ZVEREJNENE>
       </POTOMCI>
@@ -2878,19 +3256,483 @@
       <STUDOVAT_DO>11. 11. 2026 00:00</STUDOVAT_DO>
       <STUDOVAT_OD>5. 11. 2026 00:00</STUDOVAT_OD>
       <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
-      <ZMENENO>16. 9. 2026 20:18</ZMENENO>
+      <ZMENENO>4. 11. 2026 06:41</ZMENENO>
       <ZMENIL>42228</ZMENIL>
       <ZVEREJNENE>d</ZVEREJNENE>
     </POTOMCI>
     <POTOMCI>
       <name>9</name>
       <DATUM_K_NAZVU></DATUM_K_NAZVU>
-      <ID>9656011</ID>
+      <ID>9980695</ID>
       <NADPIS_PRVKU></NADPIS_PRVKU>
-      <OBSAH>Týden 9</OBSAH>
-      <OBSAH_CLOB></OBSAH_CLOB>
+      <OBSAH>Týden 9 – titrace, komplexy</OBSAH>
+      <OBSAH_CLOB>&lt;div&gt;
+  &lt;p&gt;V tomto semináři procvičíme výpočty související s přímými i nepřímými titracemi. Druhá část bude věnována komplexním sloučeninám, jejich názvosloví, struktuře a základům teorie ligandového pole.&lt;/p&gt;
+  &lt;p&gt;
+  &lt;/p&gt;
+&lt;/div&gt;&lt;h3&gt;
+&lt;/h3&gt;</OBSAH_CLOB>
       <PORADI>9</PORADI>
-      <POTOMCI></POTOMCI>
+      <POTOMCI>
+        <name>-1</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9980697</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>&lt;div&gt;
+  &lt;p&gt;V tomto semináři procvičíme výpočty související s přímými i nepřímými titracemi. Druhá část bude věnována komplexním sloučeninám, jejich názvosloví, struktuře a základům teorie ligandového pole.&lt;/p&gt;
+  &lt;p&gt; &lt;/p&gt; &lt;/div&gt;&lt;h3&gt; &lt;/h3&gt;</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>-1</PORADI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10064760</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720165</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE>anotace</SPECIFIKACE>
+        <STUDOVAT_DO></STUDOVAT_DO>
+        <STUDOVAT_OD></STUDOVAT_OD>
+        <TYP_PRVKU_ID>t</TYP_PRVKU_ID>
+        <ZMENENO>8. 11. 2026 19:43</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE></ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>-2</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9980698</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>&lt;div&gt;
+  &lt;p&gt;Po absolvování semináře student:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;řeší výpočty přímých a nepřímých titrací,&lt;/li&gt;
+    &lt;li&gt;popisuje strukturu a složení komplexních sloučenin,&lt;/li&gt;
+    &lt;li&gt;vysvětluje základní principy teorie ligandového pole,&lt;/li&gt;
+    &lt;li&gt;interpretuje vybrané vlastnosti koordinačních sloučenin na základě jejich elektronové struktury.&lt;/li&gt; &lt;/ul&gt; &lt;/div&gt;</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>-2</PORADI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10064761</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720165</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE>vystupy_z_uceni</SPECIFIKACE>
+        <STUDOVAT_DO></STUDOVAT_DO>
+        <STUDOVAT_OD></STUDOVAT_OD>
+        <TYP_PRVKU_ID>t</TYP_PRVKU_ID>
+        <ZMENENO>8. 11. 2026 19:43</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE></ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>1</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9961770</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>1</PORADI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10035946</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720165</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO></STUDOVAT_DO>
+        <STUDOVAT_OD></STUDOVAT_OD>
+        <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+        <ZMENENO>4. 11. 2026 10:28</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE></ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>2</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9961771</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>Materiály ke studiu</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>2</PORADI>
+        <POTOMCI>
+          <name>1</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9980739</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>1</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10064799</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035947</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 19:52</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>2</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9980740</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>https://z-moravec.net/chemie/zaklady-chemie/koncentrace-roztoku/titrace/|Titrace</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>2</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10064800</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035947</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>w</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 19:52</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>3</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9980741</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>https://z-moravec.net/chemie/zaklady-chemie/koncentrace-roztoku/titrace/titrace-resene-priklady/|Titrace – řešené příklady</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>3</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10064801</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035947</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>w</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 19:52</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>4</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9980756</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>https://commons.wikimedia.org/wiki/File:Argentometric_titration.webm|Video s ukázkou argentometrické titrace</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>4</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10064815</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035947</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>w</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 19:55</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>5</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9980742</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>https://z-moravec.net/chemie/zaklady-chemie/komplexni-slouceniny/|Komplexní sloučeniny</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>5</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10064802</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035947</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>w</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 19:52</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>6</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9980743</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>/www/moravec/c1040/13-komplexy.pdf</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>6</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10064803</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035947</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE>embed</SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>o</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 19:52</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>7</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9980757</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;
+		
+	
+		
+		
+	
+		
+		
+	&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>7</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10064816</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035947</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 19:55</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10035947</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720165</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO>31. 12. 2999 00:00</STUDOVAT_DO>
+        <STUDOVAT_OD>1. 1. 2000 00:00</STUDOVAT_OD>
+        <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
+        <ZMENENO>4. 11. 2026 10:28</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE>a</ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>3</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9981118</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>Třetí test</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>3</PORADI>
+        <POTOMCI>
+          <name>1</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9981119</ID>
+          <NADPIS_PRVKU>Dotazy/konzultace</NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;b&gt;Pokud budete mít jakékoliv nejasnosti/dotazy/problémy s řešením úloh, nebojte se mi napsat. Jsem dostupný na emailu hugo@chemi.muni.cz a přes systém MS Teams, příp. osobně v UKB C12/316.&lt;/b&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>1</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10065414</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10064771</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE>info</SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>x</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 20:25</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>2</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9981120</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;Ve třetím testu mohou být otázky na následující témata:&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;České chemické názvosloví&lt;/li&gt;&lt;li&gt;Látkové množství, stechiometrický vzorec&lt;/li&gt;&lt;li&gt;Chemické rovnice a stechiometrické výpočty&lt;/li&gt;&lt;li&gt;Elektronové konfigurace&lt;/li&gt;&lt;li&gt;Jaderné rovnice&lt;/li&gt;&lt;li&gt;VSEPR&lt;/li&gt;&lt;li&gt;Koncentrace&lt;/li&gt;&lt;li&gt;&lt;b&gt;Slepá periodická tabulka prvků – s a p blok (1.–7. perioda)&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;
+		
+		
+	&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>2</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10065415</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10064771</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 20:25</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI>k</PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10064771</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720165</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO>31. 12. 2999 00:00</STUDOVAT_DO>
+        <STUDOVAT_OD>1. 1. 2000 00:00</STUDOVAT_OD>
+        <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
+        <ZMENENO>8. 11. 2026 20:25</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE>a</ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>4</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9961772</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>Řešení minulého domácího úkolu</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>4</PORADI>
+        <POTOMCI>
+          <name>1</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961776</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>1</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035952</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035948</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 10:28</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>2</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9961777</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>/el/sci/podzim2026/C1040/203610766/C1040-HW07-reseni.pdf</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>2</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10035953</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035948</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE>embed</SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>o</TYP_PRVKU_ID>
+          <ZMENENO>4. 11. 2026 10:28</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10035948</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720165</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO>31. 12. 2999 00:00</STUDOVAT_DO>
+        <STUDOVAT_OD>1. 1. 2000 00:00</STUDOVAT_OD>
+        <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
+        <ZMENENO>4. 11. 2026 10:28</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE>a</ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>5</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9961773</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>Domácí úkol</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>5</PORADI>
+        <POTOMCI>
+          <name>1</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9981030</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>1</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10065336</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035949</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE></SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 20:01</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI>
+          <name>2</name>
+          <DATUM_K_NAZVU></DATUM_K_NAZVU>
+          <ID>9981031</ID>
+          <NADPIS_PRVKU></NADPIS_PRVKU>
+          <OBSAH>/el/sci/podzim2026/C1040/203610766/C1040-HW08.pdf</OBSAH>
+          <OBSAH_CLOB></OBSAH_CLOB>
+          <PORADI>2</PORADI>
+          <POTOMCI_RODIC></POTOMCI_RODIC>
+          <PRECTENOST></PRECTENOST>
+          <PRIORITA_CTENI></PRIORITA_CTENI>
+          <PRVEK_EKVIVALENCE_ID>10065337</PRVEK_EKVIVALENCE_ID>
+          <RODIC_EKVIVALENCE_ID>10035949</RODIC_EKVIVALENCE_ID>
+          <SPECIFIKACE>embed</SPECIFIKACE>
+          <STUDOVAT_DO></STUDOVAT_DO>
+          <STUDOVAT_OD></STUDOVAT_OD>
+          <TYP_PRVKU_ID>o</TYP_PRVKU_ID>
+          <ZMENENO>8. 11. 2026 20:01</ZMENENO>
+          <ZMENIL>42228</ZMENIL>
+          <ZVEREJNENE></ZVEREJNENE>
+        </POTOMCI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10035949</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720165</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO>31. 12. 2999 00:00</STUDOVAT_DO>
+        <STUDOVAT_OD>1. 1. 2000 00:00</STUDOVAT_OD>
+        <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
+        <ZMENENO>4. 11. 2026 10:28</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE>a</ZVEREJNENE>
+      </POTOMCI>
+      <POTOMCI>
+        <name>6</name>
+        <DATUM_K_NAZVU></DATUM_K_NAZVU>
+        <ID>9980709</ID>
+        <NADPIS_PRVKU></NADPIS_PRVKU>
+        <OBSAH>&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</OBSAH>
+        <OBSAH_CLOB></OBSAH_CLOB>
+        <PORADI>6</PORADI>
+        <POTOMCI_RODIC></POTOMCI_RODIC>
+        <PRECTENOST></PRECTENOST>
+        <PRIORITA_CTENI></PRIORITA_CTENI>
+        <PRVEK_EKVIVALENCE_ID>10064772</PRVEK_EKVIVALENCE_ID>
+        <RODIC_EKVIVALENCE_ID>9720165</RODIC_EKVIVALENCE_ID>
+        <SPECIFIKACE></SPECIFIKACE>
+        <STUDOVAT_DO></STUDOVAT_DO>
+        <STUDOVAT_OD></STUDOVAT_OD>
+        <TYP_PRVKU_ID>h</TYP_PRVKU_ID>
+        <ZMENENO>8. 11. 2026 19:47</ZMENENO>
+        <ZMENIL>42228</ZMENIL>
+        <ZVEREJNENE></ZVEREJNENE>
+      </POTOMCI>
       <POTOMCI_RODIC></POTOMCI_RODIC>
       <PRECTENOST></PRECTENOST>
       <PRIORITA_CTENI></PRIORITA_CTENI>
@@ -2900,7 +3742,7 @@
       <STUDOVAT_DO>18. 11. 2026 00:00</STUDOVAT_DO>
       <STUDOVAT_OD>12. 11. 2026 00:00</STUDOVAT_OD>
       <TYP_PRVKU_ID>q</TYP_PRVKU_ID>
-      <ZMENENO>16. 9. 2026 20:18</ZMENENO>
+      <ZMENENO>8. 11. 2026 19:43</ZMENENO>
       <ZMENIL>42228</ZMENIL>
       <ZVEREJNENE>d</ZVEREJNENE>
     </POTOMCI>
@@ -2919,7 +3761,7 @@
   </POTOMCI>
   <STABILNI_EKVIVALENCE_ID>9534449</STABILNI_EKVIVALENCE_ID>
   <STABILNI_PRVEK>9492349</STABILNI_PRVEK>
-  <VALIDACE_PREPOCITANO>2026-10-25</VALIDACE_PREPOCITANO>
+  <VALIDACE_PREPOCITANO>2026-11-08</VALIDACE_PREPOCITANO>
   <VALIDACE_STAV>1</VALIDACE_STAV>
   <ZMENENO>8. 9. 2026 12:09</ZMENENO>
 </ismu-el-qwarp-xml>
