@@ -65,9 +65,9 @@
 	\item Aktivita plynu závisí na jeho parciálním tlaku, obvykle se označuje jako \textbf{fugacita}.
 	\item $\mu_i = \mu_i^0 + \textrm{RT} \ln a_i$
 	\item $\mu_i$ - chemický potenciál, $\mu_i^0$ - standardní chemický potenciál
-	\item Ativitu lze vyjádřit jako součin molární koncentrace a aktivitního koeficientu
+	\item Aktivitu lze vyjádřit jako součin molární koncentrace a aktivitního koeficientu
 	\item a $ = \gamma $c
-	\item Aktivitní koeficient je úměrný náboji iontů v roztoku a iontové síle roztoku
+	\item Aktivitní koeficient závisí na náboji iontů v roztoku a iontové síle roztoku
 	\end{itemize}
 	\vfill
 }
@@ -79,7 +79,7 @@
 	\textbf{Iontová síla roztoku}
 	\begin{itemize}
 	\item $\log \gamma = -0,509\textrm{z}^2\sqrt{\textrm{I}}$
-	\item I - iontová síla roztoku - popisuje množství iontů v roztoku
+	\item I - iontová síla roztoku -- vyjadřuje vliv koncentrací a nábojů iontů v roztoku.
 	\item $I = \frac{1}{2}\sum\limits_{i=0}^n \textrm{c}_i \textrm{z}^2_i$
 	\item c$_i$ -- molalita; z$_i$ -- náboj; 0,509 -- konstanta pro vodné roztoky při 25~$^\circ$C
 	\end{itemize}
@@ -113,7 +113,7 @@
 	\begin{itemize}
 	\item Arrheniova teorie - kyseliny jsou látky, které ve vodném roztoku uvolňují ion \ce{H^+}, resp. \ce{H_3O^+}, zásady uvolňují \ce{OH^-}
 	\item Br\o nstedova teorie - kyseliny jsou donory protonů, zásady jejich akceptory
-	\item Lewisova teorie - kyseliny jsou akceptorem elektronových párů, zásady donorem
+	\item Lewisova teorie - kyseliny jsou akceptory elektronového páru, zásady donory
 	\begin{itemize}
 		\item \ce{$\underset{\text{zásada}}{\ce{|NH3}}$ + $\underset{\text{kyselina}}{\ce{BF3}}$ -> NH3\bond{->}BF3}
 	\end{itemize}
@@ -132,7 +132,7 @@
 	\item \ce{CH3COOH + H2O <=>[\text{$\textrm{pK}_a$}] H3O^+ + CH3COO^-}
 	\item \ce{NH3 + H2O <=>[\text{$\textrm{pK}_b$}] OH^- +N{\text{H}$_4^+$}}
 	\item $\textrm{pK}_a$, $\textrm{pK}_b$ - disociační konstanta
-	\item \scalebox{1.2}{$\textrm{K}_a = \frac{\ce{[H3O^+][Cl^-]}}{\ce{[HCl]}}$}; \scalebox{1.2}{$\textrm{K}_b = \frac{\ce{[OH^-][N{\textrm{H}_4^+}]}}{\ce{[NH3]}}$}
+	\item \scalebox{1.2}{$\textrm{K}_a = \frac{\ce{[H3O^+][CH3COO^-]}}{\ce{[CH3COOH]}}$}; \scalebox{1.2}{$\textrm{K}_b = \frac{\ce{[OH^-][N{\textrm{H}_4^+}]}}{\ce{[NH3]}}$}
 	\item $\textrm{pK}_a = -\log \textrm{K}_a; \textrm{pK}_b = -\log \textrm{K}_b$
 	\end{itemize}
 	\vfill
@@ -163,7 +163,7 @@
 				kys. trichloroctová & & 0 & 70 \\\hline
 			\end{tabular}
 		\end{column}
-	
+
 		\begin{column}{.5\textwidth}
 			\begin{tabular}{|l|lr@{,}l|}
 				\hline
@@ -192,6 +192,16 @@
 	\item Konjugovaná zásada k silné kyselině je slabá
 	\item Konjugovaná kyselina k slabé zásadě je silná
 	\end{itemize}
+
+	\begin{center}
+		\begin{tabular}{|l|l|}
+			\hline
+			\textbf{Kyselina} & \textbf{Konjugovaná zásada} \\\hline
+			HCl & \ce{Cl-} \\\hline
+			\ce{CH3COOH} & \ce{CH3COO-} \\\hline
+			\ce{NH4^+} & \ce{NH3} \\\hline
+		\end{tabular}
+	\end{center}
 	\vfill
 }
 
@@ -202,12 +212,12 @@
 	\begin{itemize}
 		\item Voda je amfoterní, chová se jako kyselina i zásada
 		\item \ce{2 H2O <-> H3O^+ + OH^-}
-		\item Iontový součin vody: 
+		\item Iontový součin vody:
 		\begin{itemize}
-			\item $\textrm{K}_w = \ce{[H^+][OH^-]} = 1.10^{-14}\ \textrm{mol.dm}^{-3}$
+			\item $\textrm{K}_w = \ce{[H3O^+][OH^-]} = 1.10^{-14}$
 		\end{itemize}
 		\item $\textrm{pK}_w = -\log \textrm{K}_w = 14$
-		\item Pro konjugovaný pár kyselina-zásada platí: 
+		\item Pro konjugovaný pár kyselina-zásada platí:
 		\begin{itemize}
 			\item $\textrm{K}_a\textrm{K}_b = \textrm{K}_w$
 			\item $\textrm{pK}_a + \textrm{pK}_b = \textrm{pK}_w$
@@ -221,12 +231,13 @@
 	\frametitle{}
 	\vfill
 	\begin{itemize}
-	\item $\textrm{pH} = -\log\ \textrm{a}_{H_3O^+} = -\log[\ce{H3O^+}]$
-	\item $\textrm{pOH} = -\log\ \textrm{a}_{OH^-} = -\log[\ce{OH^-}]$
-	\item pH + pOH = 14,00
-	\item pH $<$ 7 - roztok je kyselý
-	\item pH = 7 - roztok je neutrální
-	\item pH $>$ 7 - roztok je zásaditý
+		\item Pro zředěné roztoky lze aktivitu přibližně nahradit koncentrací.
+		\item $\textrm{pH} = -\log\ \textrm{a}_{H_3O^+} = -\log[\ce{H3O^+}]$
+		\item $\textrm{pOH} = -\log\ \textrm{a}_{OH^-} = -\log[\ce{OH^-}]$
+		\item pH + pOH = 14,00 (platí pro vodné roztoky při 25~$^\circ$C)
+		\item pH $<$ 7 - roztok je kyselý
+		\item pH = 7 - roztok je neutrální
+		\item pH $>$ 7 - roztok je zásaditý
 	\end{itemize}
 	\begin{center}
 	\begin{tabular}{|c|c|c|c|}
@@ -304,7 +315,7 @@
 	\item Rovnováhy v pufru lze popsat rovnicemi
 	\item \ce{CH3COOH + H2O <-> CH3COO^- + H3O^+}
 	\item \ce{CH3COONa + H2O <-> CH3COOH + Na^+ + OH^-}
-	\item Přídavkem kyseliny vzniknou molekuly kyseliny octové, přídavkem zásady ionty octanu. pH roztoku se nezmění.
+	\item Přídavkem kyseliny vzniknou molekuly kyseliny octové, přídavkem zásady ionty octanu. pH roztoku se změní pouze nepatrně.
 	\item $\textrm{pH} = \textrm{pK}_a + \log \frac{[A^-]}{[HA]}$
 	\item $\textrm{pH} = 14 - \textrm{pK}_b + \log \frac{[B]}{[BH^+]}$
 	\end{itemize}
@@ -320,7 +331,7 @@
 	\vfill
 }
 
-\subsection{Příklad výpočtu pH slabé kyselina}
+\subsection{Příklad výpočtu pH slabé kyseliny}
 \frame{
 	\frametitle{}
 	\vfill
@@ -346,16 +357,43 @@
 
 	$x = 0,0018$
 
-	$\textrm{pH} = -\log[H^+] = -\log0,018 = 2,74$
+	$\textrm{pH} = -\log[H^+] = -\log0,0018 = 2,74$
 	\vfill
 }
-\iffalse
-\section{Další informace}
+
+\section{pH v biologii}
 \frame{
 	\frametitle{}
+	\vfill
+	\begin{itemize}
+		\item Krev: pH $≈$ 7,35–7,45
+		\begin{itemize}
+			\item odchylka o několik desetin může vést k závažným poruchám organismu
+		\end{itemize}
 
-	\href{http://z-moravec.net/chemie/zaklady-chemie/}{http://z-moravec.net/}
+	\item Žaludeční šťáva: pH $≈$ 1--2
+	\begin{itemize}
+		\item umožňuje trávení potravy a ničí řadu mikroorganismů
+	\end{itemize}
+
+	\item Enzymy:
+	\begin{itemize}
+		\item většina enzymů pracuje pouze v úzkém rozmezí pH
+		\item změna pH může vést ke ztrátě jejich aktivity
+	\end{itemize}
+
+	\item Půda a rostliny:
+	\begin{itemize}
+		\item pH ovlivňuje dostupnost živin a růst rostlin
+	\end{itemize}
+
+	\item Léčiva:
+	\begin{itemize}
+		\item pH určuje rozpustnost a vstřebávání mnoha léčiv
+	\end{itemize}
+	\end{itemize}
+	\vfill
 }
-\fi
+
 
 \end{document}
