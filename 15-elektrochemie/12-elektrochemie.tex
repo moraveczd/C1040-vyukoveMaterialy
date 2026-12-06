@@ -70,11 +70,12 @@
 			\item Elektroda druhého druhu - kov pokrytý vrstvou jeho nerozpustné sloučeniny ponořený do roztoku rozpustné soli Ag$|$AgCl$|$KCl
 		\end{itemize}
 		\item Elektrodový potenciál ($E$) - potenciál elektrody vůči standardní vodíkové elektrodě, jednotkou je volt [V]
-		\item Standardní elektrodový potenciál ($E^0$) - elektrodový potenciál za standardních podmínek (0~$^\circ$C; 100~kPa)
+		\item Standardní elektrodový potenciál ($E^0$) - elektrodový potenciál za standardních podmínek
+		\item Standardní elektrodové potenciály jsou vztažny ke standardní vodíkové elektrodě a standardnímu stavu látek.
 		\item \textbf{Nernstova rovnice:}
 		\item $E = E^0 - \frac{RT}{zF}\ln c = E^0 + \frac{0,0592}{z}\log c$
 		\item \textbf{Nernstova-Petersonova rovnice:}
-		\item $E = E^0 - \frac{RT}{zF}\ln\frac{a_{red}}{a_{ox}} = E^0 + \frac{0,0592}{z}\log\frac{a_{red}}{a_{ox}}$
+		\item $E = E^0 - \frac{RT}{zF}\ln\frac{c_{red}}{c_{ox}} = E^0 + \frac{0,0592}{z}\log\frac{c_{red}}{c_{ox}}$
 	\end{itemize}
 	\vfill
 }
@@ -141,6 +142,24 @@
 	\end{columns}
 }
 
+\frame{
+	\frametitle{}
+	\vfill
+	\begin{alertblock}{Význam redukčního potenciálu}
+		Čím má kov zápornější redukční potenciál, tím má silnější redukční vlastnosti.
+	\end{alertblock}
+
+	\vspace{5mm}
+
+	\begin{tabular}{|l|l|}
+		\hline
+		\textbf{Elektroda} & \textbf{Děj} \\\hline
+		Anoda & Oxidace \\\hline
+		Katoda & Redukce \\\hline
+	\end{tabular}
+	\vfill
+}
+
 \section{Galvanický článek}
 \frame{
 	\frametitle{}
@@ -165,7 +184,8 @@
 	\item Elektrolýze může podléhat rozpouštědlo nebo ionty elektrolytu
 	\item \ce{2 H2O -> 2 H2 + O2}
 	\item \textbf{1. Faradayův zákon}
-	\item Hmotnost vyloučené látky je úměrná proudu, který prochází elektrolytem a času, po který elektrolýza probíhala
+	\item Hmotnost vyloučené látky je úměrná proudu, který prochází elektrolytem a času, po který elektrolýza probíhala. Je tedy úměrná náboji, který projde roztokem.
+	\item $Q = I.t$
 	\item $m = A.I.t = A.Q$
 	\begin{itemize}
 	\item A - elektrochemický ekvivalent, I - proud, t - čas, Q - náboj
@@ -190,6 +210,10 @@
 	\item $F = e.N_A = 1,602 176 565\times 10^{-19} . 6,022 141 29\times 10^{23}$
 	\item $F = 96 485,33\ C.mol^{-1}$
 	\end{itemize}
+
+	\begin{alertblock}{Sloučení obou zákonů}
+		$m = \frac{MIt}{Fz}$
+	\end{alertblock}
 	\vfill
 }
 
@@ -212,6 +236,19 @@
 	\end{itemize}
 	\vfill
 }
+
+\frame{
+	\frametitle{}
+	\vfill
+	\begin{itemize}
+		\item \emph{Kolik mědi se vyloučí, pokud necháme roztokem modré skalice procházet proud 2 A po dobu 30 minut?}
+		\item Při elektrolýze bude probíhat redukce měďnatého kationtu na kovovou měď, spotřebují se tedy dva elektrony: \ce{Cu^{2+} + 2 e- -> Cu}
+		\item $A = \frac{M}{F . z} = \frac{63,55}{96485 . 2} = 3,29.10^{-4}\ g.C^{-1}$
+		\item $m = A.I.t = 3,29.10^{-4} . 2 . 1800 = 1,19\ g$
+	\end{itemize}
+	\vfill
+}
+
 
 \iffalse
 \section{Další informace}
